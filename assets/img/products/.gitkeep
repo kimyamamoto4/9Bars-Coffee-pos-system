@@ -1,0 +1,8 @@
+# Product Images Folder
+
+This folder contains product images uploaded by users.
+
+The folder is empty by default. Product images will be stored here when added through the admin panel.
+
+## Git Note
+This .gitkeep file ensures the folder is tracked by Git while ignoring the actual image files.

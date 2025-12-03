@@ -1,0 +1,162 @@
+# 9Bar Coffee POS System - Git Ignore File
+
+# ====================================
+# PHP & Composer
+# ====================================
+/vendor/
+composer.lock
+composer.phar
+
+# ====================================
+# Database & Backups
+# ====================================
+*.sql
+*.sql.gz
+*.sql.zip
+database/backups/
+database/dumps/
+*.bak
+
+# ====================================
+# Configuration Files (Security)
+# ====================================
+# Uncomment these if you have sensitive config files
+# includes/database.php
+# includes/smtp_config.php
+
+# ====================================
+# Test & Debug Files
+# ====================================
+test-*.php
+*-test.php
+system-test.php
+test-connections.php
+test-printer-ports.php
+enable-auto-print.php
+debug.log
+error.log
+
+# ====================================
+# Uploaded Files & User Content
+# ====================================
+assets/img/products/*
+!assets/img/products/.gitkeep
+uploads/
+temp/
+tmp/
+
+# ====================================
+# OS & Editor Files
+# ====================================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# ====================================
+# IDE & Editor
+# ====================================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PhpStorm / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.buildpath
+.project
+.settings/
+
+# ====================================
+# Logs & Cache
+# ====================================
+*.log
+logs/
+cache/
+*.cache
+sessions/
+
+# ====================================
+# Environment Files
+# ====================================
+.env
+.env.local
+.env.*.local
+
+# ====================================
+# Documentation (Optional - Keep)
+# ====================================
+# SYSTEM_TEST_RESULTS.md
+# DATABASE_IMPORT_INSTRUCTIONS.md
+# README_QUICK_START.md
+
+# ====================================
+# Node Modules (if using any frontend tools)
+# ====================================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ====================================
+# Build Files
+# ====================================
+build/
+dist/
+*.min.js
+*.min.css
+
+# ====================================
+# Temporary Files
+# ====================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ====================================
+# Package Files
+# ====================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ====================================
+# Printer Related
+# ====================================
+staff/api/PRN
+staff/api/Thermal*
+
+# ====================================
+# Keep These Files
+# ====================================
+!.gitignore
+!README.md
+!.htaccess
